@@ -1,0 +1,17 @@
+{
+  "root": "tests\\fixture",
+  "listenIp": "127.0.0.1",
+  "user": "sharedock",
+  "pass": "ShareDock@2026",
+  "ftpPort": 2121,
+  "davPort": 8090,
+  "smbName": "ShareDockTest",
+  "smbPort": 1445,
+  "enableFtp": true,
+  "enableDav": true,
+  "enableSmb": true,
+  "readOnly": false,
+  "firewall": false,
+  "pasvFrom": 50000,
+  "pasvTo": 50100
+}

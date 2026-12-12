@@ -1,0 +1,13 @@
+{
+  "name": "sharedock-e2e",
+  "private": true,
+  "type": "module",
+  "description": "ShareDock 端到端验收脚本用到的 SMB / WebDAV / FTP 客户端依赖",
+  "dependencies": {
+    "@marsaud/smb2": "^0.18.0",
+    "basic-ftp": "^5.0.5",
+    "js-md4": "^0.3.2",
+    "ntlm": "^0.1.3",
+    "webdav": "^5.7.0"
+  }
+}

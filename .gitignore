@@ -1,0 +1,16 @@
+# 编译产物（发布时作为 release 附件，不入库）
+build/
+*.exe
+
+# 运行时配置：含明文密码，绝不入库
+config.json
+startup-error.txt
+
+# Node 客户端依赖（验收脚本用）
+tests/node_modules/
+package-lock.json
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
